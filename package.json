@@ -1,0 +1,19 @@
+{
+  "name": "stillgreen",
+  "version": "0.1.0",
+  "description": "Prove that tests passed on the exact Git worktree you still have",
+  "type": "module",
+  "bin": { "stillgreen": "src/cli.mjs" },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/*.mjs test/*.mjs",
+    "check": "npm run lint && npm test"
+  },
+  "engines": { "node": ">=20" },
+  "files": ["src", "schema", "docs", "README.md", "LICENSE", "CHANGELOG.md", "demo.svg"],
+  "keywords": ["testing", "ai-agents", "verification", "git", "developer-tools", "provenance"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/jovial-liu/stillgreen.git" },
+  "bugs": { "url": "https://github.com/jovial-liu/stillgreen/issues" },
+  "homepage": "https://github.com/jovial-liu/stillgreen#readme"
+}

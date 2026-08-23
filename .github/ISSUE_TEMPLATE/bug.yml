@@ -1,0 +1,23 @@
+name: Bug report
+description: Report incorrect receipt creation or verification
+title: "bug: "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Include the expected and actual result.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Minimal reproduction
+      description: Include commands and a minimal file layout. Remove secrets first.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Environment
+      description: stillgreen, Node.js, Git, and operating system versions
+    validations:
+      required: true
